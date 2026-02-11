@@ -190,8 +190,8 @@
     if (!contactForm) return;
 
     const patterns = {
-      firstName: /^[a-zA-ZÀ-ÿs\-']{2,50}$/,
-      lastName: /^[a-zA-ZÀ-ÿs\-']{2,50}$/,
+      firstName: /^[a-zA-ZÀ-ÿ\s\-']{2,50}$/,
+      lastName: /^[a-zA-ZÀ-ÿ\s\-']{2,50}$/,
       email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
       phone: /^[\+\d\s\(\)\-]{10,20}$/,
       subject: /^.{2,100}$/,

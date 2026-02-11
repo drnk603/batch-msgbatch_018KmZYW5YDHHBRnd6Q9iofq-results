@@ -1010,7 +1010,6 @@ small {
   transition: all var(--transition-base);
   display: flex;
   flex-direction: column;
-  height: 100%;
   position: relative;
   overflow: hidden;
 }
